@@ -68,7 +68,13 @@
   ],
   "count": 10,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "Hannover 96",
+  "away": "Hertha BSC",
+  "score": "1:4",
+  "result": "N",
+  "goals_for": 1,
+  "goals_against": 4
  },
  {
   "slug": "gw3",
@@ -127,7 +133,13 @@
   ],
   "count": 8,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "1. FC Nürnberg",
+  "away": "Hannover 96",
+  "score": "0:3",
+  "result": "S",
+  "goals_for": 3,
+  "goals_against": 0
  },
  {
   "slug": "gw4",
@@ -192,7 +204,13 @@
   ],
   "count": 9,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "Hannover 96",
+  "away": "1. FC Kaiserslautern",
+  "score": "0:4",
+  "result": "N",
+  "goals_for": 0,
+  "goals_against": 4
  },
  {
   "slug": "gw5",
@@ -251,7 +269,13 @@
   ],
   "count": 8,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "VfL Bochum",
+  "away": "Hannover 96",
+  "score": "5:3",
+  "result": "N",
+  "goals_for": 3,
+  "goals_against": 5
  },
  {
   "slug": "gw6",
@@ -298,7 +322,13 @@
   ],
   "count": 6,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "VfB Stuttgart",
+  "away": "Hannover 96",
+  "score": "10:0",
+  "result": "N",
+  "goals_for": 0,
+  "goals_against": 10
  },
  {
   "slug": "gw7",
@@ -393,7 +423,13 @@
   ],
   "count": 12,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "Eintracht Frankfurt",
+  "away": "Hannover 96",
+  "score": "4:3",
+  "result": "N",
+  "goals_for": 3,
+  "goals_against": 4
  },
  {
   "slug": "gw9",
@@ -434,7 +470,13 @@
   ],
   "count": 5,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "Hannover 96",
+  "away": "Hertha BSC",
+  "score": "1:11",
+  "result": "N",
+  "goals_for": 1,
+  "goals_against": 11
  },
  {
   "slug": "gw10",
@@ -547,7 +589,13 @@
   ],
   "count": 17,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "1. FC Nürnberg",
+  "away": "Hannover 96",
+  "score": "2:12",
+  "result": "S",
+  "goals_for": 12,
+  "goals_against": 2
  },
  {
   "slug": "gw11",
@@ -630,7 +678,13 @@
   ],
   "count": 12,
   "category": "liga",
-  "thumb": 0
+  "thumb": 7,
+  "home": "1. FC Kaiserslautern",
+  "away": "Hannover 96",
+  "score": "10:0",
+  "result": "N",
+  "goals_for": 0,
+  "goals_against": 10
  },
  {
   "slug": "gw12",
@@ -791,7 +845,13 @@
   ],
   "count": 25,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "Hannover 96",
+  "away": "VfL Bochum",
+  "score": "2:1",
+  "result": "S",
+  "goals_for": 2,
+  "goals_against": 1
  },
  {
   "slug": "gw13",
@@ -814,7 +874,13 @@
   ],
   "count": 2,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "Hannover 96",
+  "away": "VfB Stuttgart",
+  "score": "3:2",
+  "result": "S",
+  "goals_for": 3,
+  "goals_against": 2
  },
  {
   "slug": "gw14",
@@ -897,7 +963,13 @@
   ],
   "count": 12,
   "category": "liga",
-  "thumb": 0
+  "thumb": 0,
+  "home": "SG Dynamo Dresden",
+  "away": "Hannover 96",
+  "score": "10:0",
+  "result": "N",
+  "goals_for": 0,
+  "goals_against": 10
  },
  {
   "slug": "sonst-meetup",
@@ -1143,6 +1215,12 @@
   ],
   "count": 10,
   "category": "cup",
-  "thumb": 2
+  "thumb": 2,
+  "home": "Hannover 96",
+  "away": "1. FC Nürnberg",
+  "score": "1:8",
+  "result": "N",
+  "goals_for": 1,
+  "goals_against": 8
  }
 ]

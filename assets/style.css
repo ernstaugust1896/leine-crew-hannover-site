@@ -34,7 +34,7 @@ body.archiv-open .backdrop{opacity:1;visibility:visible}
 /* main */
 main{margin-top:var(--header);min-height:calc(100vh - var(--header));background-image:linear-gradient(rgba(0,0,0,.9),rgba(0,0,0,.9)),url(background_image.webp);background-size:cover;background-position:center;background-attachment:fixed}
 .page-head{text-align:center;padding-top:8px}
-h1.page-title{font-family:"Kaushan Script",cursive;font-weight:400;font-size:60px;line-height:1;margin:32px 16px;word-spacing:.5rem}
+h1.page-title{font-family:"Kaushan Script",cursive;font-weight:400;font-size:60px;line-height:1;margin:32px 16px;word-spacing:.5rem;text-align:center}
 .breadcrumbs{max-width:1200px;margin:0 auto;padding:16px 24px 0;font-size:16px;opacity:.8;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .breadcrumbs a:hover{text-decoration:underline}
 .breadcrumbs .sep{opacity:.5}
@@ -117,3 +117,29 @@ footer .imp{margin-bottom:8px}
 .season-card.disabled:hover{border-color:#ffffff14}
 .season-card .cover.blank{background:repeating-linear-gradient(45deg,#0e0e0e,#0e0e0e 14px,#171717 14px,#171717 28px);color:#8b8b8b;font-size:20px;letter-spacing:.08em;text-transform:uppercase}
 .season-card .cover.blank span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+
+/* results + scores */
+.score-badge{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.78);border:1px solid #ffffff33;color:#fff;border-radius:6px;padding:2px 8px;font-size:20px;line-height:1.2;letter-spacing:.03em}
+.score-badge.S{background:#267f00}
+.score-badge.N{background:#9b1c1c}
+.pill{display:inline-block;border-radius:999px;padding:0 9px;font-size:14px;line-height:1.8;letter-spacing:.02em;vertical-align:middle}
+.pill.S{background:#267f00;color:#fff}
+.pill.U{background:#6b7280;color:#fff}
+.pill.N{background:#9b1c1c;color:#fff}
+.meta.res{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.meta .score{font-size:22px;color:#fff;letter-spacing:.04em}
+.meta .dim{opacity:.6;font-size:15px}
+.scoreline{display:flex;align-items:center;justify-content:center;gap:18px;margin:4px 16px 6px;font-size:30px;line-height:1.2}
+.scoreline .team{opacity:.9}
+.scoreline b{font-family:Signatra,'Kaushan Script',cursive;font-size:42px;letter-spacing:.06em}
+.result-line{text-align:center;margin:0 0 28px;display:flex;justify-content:center;align-items:center;gap:10px}
+.result-line .dim{opacity:.6;font-size:15px}
+.results{width:calc(100% - 64px);max-width:1100px;margin:8px auto 32px;border-collapse:collapse;font-size:17px}
+.results th,.results td{padding:8px 12px;text-align:left;border-bottom:1px solid #ffffff1a}
+.results th{font-size:14px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;font-weight:400}
+.results td.sc{white-space:nowrap}
+.results td.sc b{font-size:19px;margin-right:8px}
+.results tr.ph{opacity:.55}
+@media(max-width:640px){.results{font-size:14px;width:calc(100% - 24px)}.scoreline{font-size:20px;gap:10px}.scoreline b{font-size:30px}}
+
+.colon{font-family:"Segoe UI",system-ui,sans-serif;font-weight:600;padding:0 2px;opacity:.9}
