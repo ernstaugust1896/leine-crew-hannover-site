@@ -340,7 +340,13 @@
   "category": "liga",
   "thumb": 0,
   "placeholder": true,
-  "note": "Hannover 96 nicht angetreten – Wertung für Dynamo Dresden"
+  "note": "Hannover 96 nicht angetreten – Wertung für Dynamo Dresden",
+  "home": "Hannover 96",
+  "away": "SG Dynamo Dresden",
+  "score": "0:10",
+  "result": "N",
+  "goals_for": 0,
+  "goals_against": 10
  },
  {
   "slug": "gw8",

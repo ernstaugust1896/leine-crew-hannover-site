@@ -116,10 +116,10 @@ footer .imp{margin-bottom:8px}
 .season-card.disabled{cursor:default;opacity:.85;border-color:#ffffff14}
 .season-card.disabled:hover{border-color:#ffffff14}
 .season-card .cover.blank{background:repeating-linear-gradient(45deg,#0e0e0e,#0e0e0e 14px,#171717 14px,#171717 28px);color:#8b8b8b;font-size:20px;letter-spacing:.08em;text-transform:uppercase}
-.season-card .cover.blank span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.season-card .cover.blank .blank-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
 
 /* results + scores */
-.score-badge{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.78);border:1px solid #ffffff33;color:#fff;border-radius:6px;padding:2px 8px;font-size:20px;line-height:1.2;letter-spacing:.03em}
+.score-badge{position:absolute;top:8px;right:8px;z-index:2;background:rgba(0,0,0,.78);border:1px solid #ffffff33;color:#fff;border-radius:6px;padding:2px 8px;font-size:20px;line-height:1.2;letter-spacing:.03em}
 .score-badge.S{background:#267f00}
 .score-badge.N{background:#9b1c1c}
 .pill{display:inline-block;border-radius:999px;padding:0 9px;font-size:14px;line-height:1.8;letter-spacing:.02em;vertical-align:middle}
