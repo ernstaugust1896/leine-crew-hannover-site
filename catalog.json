@@ -1153,6 +1153,95 @@
   "thumb": 0
  },
  {
+  "slug": "sonst-gvl-meetup",
+  "title": "GVL Meetup",
+  "date": "17.12.2026",
+  "iso": "2026-12-17",
+  "images": [
+   {
+    "big": "img/sonst-gvl-meetup-01.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-01.webp",
+    "w": 668,
+    "h": 469
+   },
+   {
+    "big": "img/sonst-gvl-meetup-02.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-02.webp",
+    "w": 1434,
+    "h": 827
+   },
+   {
+    "big": "img/sonst-gvl-meetup-03.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-03.webp",
+    "w": 1475,
+    "h": 756
+   },
+   {
+    "big": "img/sonst-gvl-meetup-04.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-04.webp",
+    "w": 1800,
+    "h": 915
+   },
+   {
+    "big": "img/sonst-gvl-meetup-05.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-05.webp",
+    "w": 1800,
+    "h": 1014
+   },
+   {
+    "big": "img/sonst-gvl-meetup-06.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-06.webp",
+    "w": 1800,
+    "h": 970
+   },
+   {
+    "big": "img/sonst-gvl-meetup-07.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-07.webp",
+    "w": 1613,
+    "h": 814
+   },
+   {
+    "big": "img/sonst-gvl-meetup-08.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-08.webp",
+    "w": 1758,
+    "h": 1077
+   },
+   {
+    "big": "img/sonst-gvl-meetup-09.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-09.webp",
+    "w": 1758,
+    "h": 1077
+   },
+   {
+    "big": "img/sonst-gvl-meetup-10.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-10.webp",
+    "w": 1514,
+    "h": 719
+   },
+   {
+    "big": "img/sonst-gvl-meetup-11.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-11.webp",
+    "w": 1514,
+    "h": 719
+   },
+   {
+    "big": "img/sonst-gvl-meetup-12.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-12.webp",
+    "w": 1679,
+    "h": 877
+   },
+   {
+    "big": "img/sonst-gvl-meetup-13.webp",
+    "thumb": "img/thumbs/sonst-gvl-meetup-13.webp",
+    "w": 1297,
+    "h": 596
+   }
+  ],
+  "count": 13,
+  "category": "sonst",
+  "thumb": 9
+ },
+ {
   "slug": "gvl-cup-r1",
   "title": "GVL-Cup, 1. Runde: Hannover 96 – 1. FC Nürnberg",
   "date": "08.10.2026",
